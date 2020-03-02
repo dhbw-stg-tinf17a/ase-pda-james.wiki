@@ -28,7 +28,7 @@ assignee and tags accordingly.
     This allows for the pull request to be automatically linked to the issue. When accepted, the issue will be closed automatically.
 6. Wait for the pull request to be approved.
 
-Generally, make sure to resolve one issue per branch and pull request in order to allow for quicker integration of new code into production. If applicable, include *all* issue IDs to branch and pull request names.
+Generally, make sure to resolve one issue per branch and pull request in order to allow for quicker integration of new code into production. If applicable, include *all* issue IDs to branch and pull request names. **In case the change you are pursuing is not trivial (e.g. missing semicolon, typo, minor formatting change, etc.), make sure to always create an issue alongside your pull request!**
 
 ### Project Board
 - **Backlog**: contains all tasks required to be done before project submission (added as we go)
