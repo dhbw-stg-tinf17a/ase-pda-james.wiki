@@ -1,0 +1,1 @@
+[Developer Documentation](https://developers.google.com/places/web-service/search)
