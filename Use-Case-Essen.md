@@ -3,8 +3,9 @@ Der Use Case soll einem eine Nachricht schicken, wo man heute Essen kann und wan
 
 ## Services
 ### Präferenzen
-* Checkt welches Transportmittel bevorzugt wird○
-* Checkt wie lang man zum Essen braucht○Vegan/Vegetraisch/Alles
+* `travel`Checkt welches Transportmittel bevorzugt wird
+* Checkt wie lang man zum Essen braucht
+* Vegan/Vegetarisch/Alles
 * Checkt was man isst
 
 ### VVS
@@ -12,6 +13,6 @@ Der Use Case soll einem eine Nachricht schicken, wo man heute Essen kann und wan
 ### Google Maps
 * Checkt Weg zur Bahn und Weg von Bahn zur Mensa
 ### Kalender
-* Checkt Vorlesungsplan um zu sagen so viel Zeit hat man
+* Checkt Vorlesungsplan um zu sagen so viel Zeit hat
 ### Mensa Speiseplan
 * Checkt was es zu essen gibt
