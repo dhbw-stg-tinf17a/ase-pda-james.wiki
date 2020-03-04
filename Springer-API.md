@@ -1,4 +1,11 @@
-# Example
+# Examples
+
+## Documentation
+
+[Springer Docs](https://dev.springernature.com/restfuloperations)
+
+There is a little link saying "next section" at the bottom of the page content, easy to miss.
+
 ## Get Records by Title
 ### Request
 ```
