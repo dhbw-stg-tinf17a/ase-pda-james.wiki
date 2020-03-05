@@ -39,3 +39,10 @@ Generally, make sure to resolve one issue per branch and pull request in order t
 
 ### Labels
 Label Naming convention: `<area> → <area>/<specification> `
+
+### Dealing with package-lock.json conflicts
+The following method should be chosen to resolve this conflict without errors:
+1. Run `git pull origin dev` to pull the dev branch onto your feature branch
+2. Resolve your package-lock.json merge conflict by keeping "theirs" (the one that is on dev)
+3. Run `npm install`, this will update the package-lock.json to also contain your changes
+4. Your version of the package-lock.json is now the one that should be chosen in the merge conflict of the pull request
