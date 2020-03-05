@@ -1,4 +1,4 @@
-# Examples
+# Springer API
 
 ## Documentation
 
@@ -6,11 +6,10 @@
 
 There is a little link saying "next section" at the bottom of the page content, easy to miss.
 
-## Get Records by Title
-### Request
-```
-GET http://api.springernature.com/metadata/json?q=user%20experience&api_key=<key>
-```
+## getByTitle
+
+### Parameters
+* `title`: the search term that should appear in the title of the article/title
 ### Response
 ```json
 {
