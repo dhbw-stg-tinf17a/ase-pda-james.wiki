@@ -4,3 +4,4 @@ Following environment variables are needed:
 * WATSON_T2S=the-project-wt2s-key
 * MAILER_USER=the-project-gmail-email
 * MAILER_PASSWORD=the-project-gmail-password
+* SPRINGER_TOKEN=springer-token
