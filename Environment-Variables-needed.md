@@ -4,5 +4,7 @@ Following environment variables are needed:
 * WATSON_T2S=the-project-wt2s-key
 * MAILER_USER=the-project-gmail-email
 * MAILER_PASSWORD=the-project-gmail-password
-* SPRINGER_TOKEN=springer-token
-* GOOGLE_CUSTOM_SEARCH_ENGINE_ID=google-search-engine-id
+* SPRINGER_TOKEN=the-project-springer-token
+* GOOGLE_CUSTOM_SEARCH_ENGINE_ID=the-project-google-search-engine-id
+* WATSON_T2S=the-project-watson-t2s-key
+* WATSON_ASSISSTANT_KEY=the-project-watson-assisstant-key
