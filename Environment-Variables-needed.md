@@ -5,3 +5,4 @@ Following environment variables are needed:
 * MAILER_USER=the-project-gmail-email
 * MAILER_PASSWORD=the-project-gmail-password
 * SPRINGER_TOKEN=springer-token
+* GOOGLE_CUSTOM_SEARCH_ENGINE_ID=google-search-engine-id
