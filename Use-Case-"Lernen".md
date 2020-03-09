@@ -3,7 +3,7 @@ Der User kann mit Hilfe dieses Use Cases Termine zum Lernen erstellen.
 
 # Angefragte APIs
 * Springer: Artikel und Bücher zu einem Stichwort finden
-* Google Places: Bibliotheken finden
+* Google Places: Bibliotheken finden + Öffnungszeiten
 * Google Calendar: freie Timeslots finden, Termin anlegen
 * Email: Zusammenfassung Artikel per Email schicken
 * Preferences: Email vom User
