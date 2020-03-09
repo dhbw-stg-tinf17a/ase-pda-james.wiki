@@ -3,7 +3,8 @@ Der Use Case soll einem eine Nachricht schicken, wo man heute Essen kann und wan
 
 ## Services
 ### Präferenzen
-* `travel`Checkt welches Transportmittel bevorzugt wird
+* Checkt welches Transportmittel bevorzugt wird
+=> transport_method in Google Maps
 * Checkt wie lang man zum Essen braucht
 * Vegan/Vegetarisch/Alles
 * Checkt was man isst
