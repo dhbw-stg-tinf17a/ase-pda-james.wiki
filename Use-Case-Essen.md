@@ -21,10 +21,10 @@ Der Use Case soll einem eine Nachricht schicken, wo man heute Essen kann und wan
 ### Ablauf (WIP):
 U: "Ich möchte Essen"
 
-B: "Wie lange möchtest du Essen" -> Preferences
+B: "Wie lange möchtest du Essen" -> Preferences? Calendar?
 
 B: "Deine nächste Vorlesung begint um x Uhr - du hast y Minuten Zeit zum Essen"  -> Calendar
 
-B:  "Was möchtest du Essen?"
+B:  "Was möchtest du Essen?" -> Preferences vorschlagen
 
 B: "Wie möchtest du dort hin kommen?" -> gmaps travel method implementieren
