@@ -5,7 +5,7 @@ Der User kann mit Hilfe dieses Use Cases Termine zum Lernen erstellen.
 * Springer: Artikel und Bücher zu einem Stichwort finden
 * Google Places: Bibliotheken finden
 * Google Calendar: freie Timeslots finden, Termin anlegen
-* Preferences: bevorzugte Bibliothek finden
+* Email: Zusammenfassung Artikel per Email schicken
 
 # Ablauf
 U: "Ich will lernen."
@@ -18,14 +18,22 @@ B: Zeigt freie Timeslots an, die länger als 90 Minuten sind (als Inline Buttons
 
 U: Wählt Timeslot aus.
 
-B: "Möchtest du in deiner Lieblingsbibliothek lernen?"
+B: "In welcher Bibliothek möchtest du lernen?"
 
-B: Zeigt Ja/Nein als Inline Buttons.
-
-U: Wählt aus.
-
-B: Falls ja => erstelle Termin und schicke Link in den Chat. Falls nein => Zeige Bibliotheken als Inline Buttons an.
+B: Zeige Bibliotheken als Inline Buttons an + Option zu Hause
 
 U: wählt aus.
+
+B: "Zu welchem Stichwort möchtest du lernen?"
+
+U: gibt Stichwort ein
+
+B: "Ich schicke dir die Artikel, die ich gefunden habe, per Mail."
+
+B: sendet Email
+
+B: "Ich habe dir einen Termin erstellt. Viel Spaß beim Lernen!"
+
+B: erstellt Termin
 
 Fertig.
