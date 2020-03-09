@@ -6,6 +6,7 @@ Der User kann mit Hilfe dieses Use Cases Termine zum Lernen erstellen.
 * Google Places: Bibliotheken finden
 * Google Calendar: freie Timeslots finden, Termin anlegen
 * Email: Zusammenfassung Artikel per Email schicken
+* Preferences: Email vom User
 
 # Ablauf
 U: "Ich will lernen."
