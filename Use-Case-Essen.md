@@ -25,4 +25,6 @@ B: "Wie lange möchtest du Essen" -> Preferences
 
 B: "Deine nächste Vorlesung begint um x Uhr - du hast y Minuten Zeit zum Essen"  -> Calendar
 
-B:  
+B:  "Was möchtest du Essen?"
+
+B: "Wie möchtest du dort hin kommen?" -> gmaps travel method implementieren
