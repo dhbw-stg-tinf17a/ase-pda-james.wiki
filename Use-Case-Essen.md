@@ -15,8 +15,8 @@ Der Use Case soll einem eine Nachricht schicken, wo man heute Essen kann und wan
 * Checkt Weg zur Bahn und Weg von Bahn zur Mensa
 ### Kalender
 * Checkt Vorlesungsplan um zu sagen so viel Zeit hat
-### Mensa Speiseplan
-* Checkt was es zu essen gibt
+### Places 
+* Such Restaurants
 
 ### Ablauf (WIP):
 U: "Ich möchte Essen"
