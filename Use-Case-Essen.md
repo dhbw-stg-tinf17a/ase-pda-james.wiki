@@ -17,3 +17,9 @@ Der Use Case soll einem eine Nachricht schicken, wo man heute Essen kann und wan
 * Checkt Vorlesungsplan um zu sagen so viel Zeit hat
 ### Mensa Speiseplan
 * Checkt was es zu essen gibt
+
+### Ablauf (WIP):
+U: "Ich möchte Essen"
+B: "Wie lange möchtest du Essen" -> Preferences
+B: "Deine nächste Vorlesung begint um x Uhr - du hast y Minuten Zeit zum Essen"  -> Calendar
+B:  
