@@ -1,7 +1,7 @@
 [Developer Documentation](https://developers.google.com/places/web-service/search)
 
 # getPlaceByText
-##Parameters
+## Parameters
 * `query`: the search term that should be related to the place
 ## Optional Parameters
 * _region_— ccTLD (country code top-level domain) two-character value. Most ccTLD codes are identical to ISO 3166-1 codes, with some exceptions. This parameter will only influence, not fully restrict, search results. If more relevant results exist outside of the specified region, they may be included. When this parameter is used, the country name is omitted from the resulting formatted_address for results in the specified region.
@@ -17,7 +17,7 @@
 {}
 
 # getPlaceById
-##Parameters
+## Parameters
 * `id`: the id of the place you want to search
 ## Response
 ```json
