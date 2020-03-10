@@ -14,7 +14,7 @@
 * _type_— Restricts the results to places matching the specified type. Only one type may be specified (if more than one type is provided, all types following the first entry are ignored). See the list of supported types.
 ## Response
 ```json
-{}
+{}```
 
 # getPlaceById
 ## Parameters
