@@ -28,3 +28,5 @@ B: "Deine nächste Vorlesung beginnt um x Uhr - du hast y Minuten Zeit zum Essen
 B: "Was möchtest du Essen?" -> Preferences vorschlagen
 
 B: "Wie möchtest du dort hin kommen?" Auto|VVS -> gmaps travel method implementieren
+
+B: Streckenbeschreibung: Maps Link | VVS
