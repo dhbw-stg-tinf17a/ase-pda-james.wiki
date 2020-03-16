@@ -5,6 +5,7 @@ In order to use the API in your use cases, you need to provide them with the `db
 ```javascript
 module.exports = function(db, oAuth2Client) {
   const cal = require("../services/gcalendar")(db, oAuth2Client);
+...
 }
 ```
 # Functions
