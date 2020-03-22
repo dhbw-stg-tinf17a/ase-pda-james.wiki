@@ -25,7 +25,7 @@ array containing the next 15 calendar entries from the calendar provided.
 
 **Example:**
 
-```javascript
+```json
 [
   {
     title: 'Test',
@@ -68,7 +68,7 @@ The `start` and `end` properties either contain an `date` or `dateTime` property
 array containing busy time slots.
 
 **Example:**
-```javascript
+```json
 [
   { start: '2020-03-10T08:00:00Z', end: '2020-03-10T13:00:00Z' },
   { start: '2020-03-10T14:00:00Z', end: '2020-03-10T16:30:00Z' },
