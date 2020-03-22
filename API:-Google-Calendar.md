@@ -48,3 +48,12 @@ The `start` and `end` properties either contain an `date` or `dateTime` property
 
 ### Return
 `timeUntil`: `number`. Time remaining until the next event in the requested calendar starts, in minutes.
+
+## getStartOfFirstEvent
+### Parameters
+`timeMin`: `string`. ISO date string
+`timeMax`: `string`. ISO date string
+`lectureCalendarId`: `string`. ID of the lecture calendar. Might be refactored.
+
+### Return
+`startOfFirst`: `Date || null`. Start of the first event in the specified time frame. If there is no event in the time frame, return `null`.
