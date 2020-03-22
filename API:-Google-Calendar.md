@@ -51,9 +51,28 @@ The `start` and `end` properties either contain an `date` or `dateTime` property
 
 ## getStartOfFirstEvent
 ### Parameters
-`timeMin`: `string`. ISO date string
-`timeMax`: `string`. ISO date string
+`timeMin`: `string`. ISO date string.
+`timeMax`: `string`. ISO date string.
 `lectureCalendarId`: `string`. ID of the lecture calendar. Might be refactored.
 
 ### Return
 `startOfFirst`: `Date || null`. Start of the first event in the specified time frame. If there is no event in the time frame, return `null`.
+
+## getBusySlotsByCalendarId
+### Parameters
+`timeMin`: `string`. ISO date string.
+`timeMax`: `string`. ISO date string.
+`calendarId`: `string`. ID of a calendar.
+
+### Return
+array containing busy time slots.
+
+**Example:**
+```javascript
+[
+  { start: '2020-03-10T08:00:00Z', end: '2020-03-10T13:00:00Z' },
+  { start: '2020-03-10T14:00:00Z', end: '2020-03-10T16:30:00Z' },
+  ...
+]
+
+```
