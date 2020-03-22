@@ -41,3 +41,10 @@ array containing the next 15 calendar entries from the calendar provided.
 ]
 ```
 The `start` and `end` properties either contain an `date` or `dateTime` property, depending on whether the event is full-day or has a specific start and end time.
+
+## getTimeUntilNextEvent
+### Parameters
+`calendarId`: `string?`. If none is provided, it will default to `"primary"`.
+
+### Return
+`timeUntil`: `number`. Time remaining until the next event in the requested calendar starts, in minutes.
