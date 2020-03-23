@@ -96,7 +96,7 @@
       "city":"Stuttgart",
       "name":"Giebel Apotheke"
    
-},
+    },
 ...
 ]
 ```
