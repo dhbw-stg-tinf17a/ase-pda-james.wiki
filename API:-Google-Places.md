@@ -76,7 +76,162 @@
    "status":"OK"
 }
 ```
-
+# getFormattedAddress
+## Parameters
+* `query`: the search term that should be related to the place
+## optional Parameters
+* `location`: The latitude/longitude around which to retrieve place information. This must be specified as latitude,longitude. If you specify a location parameter, you must also specify a radius parameter
+* `radius`: Defines the distance (in meters) within which to return place results. The maximum allowed radius is 50 000 meters. 
+* `type`: Restricts the results to places matching the specified type. Only one type may be specified (if more than one type is provided, all types following the first entry are ignored) ([Supported types](https://developers.google.com/places/web-service/supported_types))
+* `region`: ccTLD (country code top-level domain) two-character value. Most ccTLD codes are identical to ISO 3166-1 codes, with some exceptions. This parameter will only influence, not fully restrict, search results. If more relevant results exist outside of the specified region, they may be included. When this parameter is used, the country name is omitted from the resulting formatted_address for results in the specified region.
+* `language`: The language code, indicating in which language the results should be returned, if possible. See the list of supported languages and their codes. Note that we often update supported languages so this list may not be exhaustive.
+* `minprice` and `maxprice` (optional) — Restricts results to only those places within the specified price level. Valid values are in the range from 0 (most affordable) to 4 (most expensive), inclusive. The exact amount indicated by a specific value will vary from region to region.
+* `opennow`: Returns only those places that are open for business at the time the query is sent. Places that do not specify opening hours in the Google Places database will not be returned if you include this parameter in your query.
+* `pagetoken`: Returns up to 20 results from a previously run search. Setting a pagetoken parameter will execute a search with the same parameters used previously — all parameters other than pagetoken will be ignored.
+## Response
+```json
+[   {
+      "street":"Ernst-Reuter-Platz 2",
+      "postalCode":"70499",
+      "city":"Stuttgart",
+      "name":"Giebel Apotheke"
+   
+},
+   {
+      "street":"Weilimdorfer Str. 91",
+      "postalCode":"70839",
+      "city":"Gerlingen",
+      "name":"Apotheke im Real"
+   
+},
+   {
+      "street":"Weilimdorfer Str. 33",
+      "postalCode":"70839",
+      "city":"Gerlingen",
+      "name":"Goethe-Apotheke"
+   
+},
+   {
+      "street":"Löwen-Markt 13",
+      "postalCode":"70499",
+      "city":"Stuttgart",
+      "name":"Stadt Apotheke Weilimdorf"
+   
+},
+   {
+      "street":"Kirchstraße 10",
+      "postalCode":"70839",
+      "city":"Gerlingen",
+      "name":"Adler Apotheke"
+   
+},
+   {
+      "street":"Hauptstraße 54",
+      "postalCode":"70839",
+      "city":"Gerlingen",
+      "name":"Schiller Apotheke"
+   
+},
+   {
+      "street":"Marktstraße 10",
+      "postalCode":"70173",
+      "city":"Stuttgart",
+      "name":"Schwanenapotheke"
+   
+},
+   {
+      "street":"Büchsenstraße 10",
+      "postalCode":"70173",
+      "city":"Stuttgart",
+      "name":"Kreuser'sche Apotheke"
+   
+},
+   {
+      "street":"Königstraße 28",
+      "postalCode":"70173",
+      "city":"Stuttgart",
+      "name":"Königsbau Apothecary"
+   
+},
+   {
+      "street":"Liststraße 38",
+      "postalCode":"70180",
+      "city":"Stuttgart",
+      "name":"Hubertus-Apotheke"
+   
+},
+   {
+      "street":"Herdweg 24",
+      "postalCode":"70174",
+      "city":"Stuttgart",
+      "name":"Kaiser-Apotheke Stuttgart"
+   
+},
+   {
+      "street":"Charlottenstraße 21",
+      "postalCode":"70182",
+      "city":"Stuttgart",
+      "name":"Charlotten Apotheke"
+   
+},
+   {
+      "street":"Nordbahnhofstraße 61",
+      "postalCode":"70191",
+      "city":"Stuttgart",
+      "name":"Nordbahnhof Apotheke"
+   
+},
+   {
+      "street":"Gerlinger Str. 18",
+      "postalCode":"71254",
+      "city":"Ditzingen",
+      "name":"Bahnhof Apotheke"
+   
+},
+   {
+      "street":"Königstraße 49",
+      "postalCode":"70173",
+      "city":"Stuttgart",
+      "name":"Europa Apotheke oHG"
+   
+},
+   {
+      "street":"Stuttgarter Str. 92",
+      "postalCode":"70469",
+      "city":"Stuttgart",
+      "name":"Talkrabb Apotheke Feuerbach"
+   
+},
+   {
+      "street":"Arnulf-Klett-Passage 31",
+      "postalCode":"70173",
+      "city":"Stuttgart",
+      "name":"U-Apotheke Klettpassage am HBF"
+   
+},
+   {
+      "street":"Stuttgarter Str. 46",
+      "postalCode":"70469",
+      "city":"Stuttgart",
+      "name":"Apotheke im E-Center"
+   
+},
+   {
+      "street":"Pforzheimer Str. 365",
+      "postalCode":"70499",
+      "city":"Stuttgart",
+      "name":"Solitude-Apotheke"
+   
+},
+   {
+      "street":"Am Kochenhof 12",
+      "postalCode":"70192",
+      "city":"Stuttgart",
+      "name":"Laralex-Apotheke Killesberg"
+   
+}
+]
+```
 # getPlaceById
 ## Parameters
 * `id`: the id of the place you want to search
