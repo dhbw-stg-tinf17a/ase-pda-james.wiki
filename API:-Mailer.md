@@ -1,3 +1,6 @@
 # sendMail
 ## Parameters
-recipient, subject, text, htmlText
+* `recipient`
+* `subject` 
+* `text`
+* `htmlText`
