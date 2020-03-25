@@ -1,5 +1,12 @@
-NOTE: Watson Assistant has to answer with `<usecase-name>_<identifier>` (in this case "tasks_show") so that the code in the `onUpdate` function is called.
+# Prefixes
+* `absent_`
+* `book_`
+* `meals_` 
+* `tasks_` 
+* `uniNotifier_`
 
+NOTE: Watson Assistant has to answer with `<usecase-name>_<identifier>` (in this case "tasks_show") so that the code in the `onUpdate` function is called.
+# Example Use Case
 This is an example on how to implement a basic usecase that can send / receive a message and also send and receive buttons and their answer-data:
 ```
 module.exports = () => {
