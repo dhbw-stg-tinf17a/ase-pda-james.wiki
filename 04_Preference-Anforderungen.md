@@ -33,7 +33,9 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * `lectureCalId`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
 
 **Abwesend**
-
+* `homeAddr`: Adresse als String lat, lang
+* `lecutureCal`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
+* `secretaryMail`: Mailaddresse vom Sekretariat
 ### Diese Präferenzen müssen im Setup gesetzt werden
 **To-Do**
 
