@@ -16,7 +16,9 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * `lecutureCal`: Vorlesungskalender
 
 **Abwesend**
-
+* `homeAddr`: Adresse zuhause
+* `lecutureCal`: Vorlesungskalender
+* `secretaryMail`: Addresse vom Sekretariat
 ### Diese Präferenzen werden implizit gesetzt (bspw. für bessere Anwendungsperformance), unter welchen Umständen, und wie
 **To-Do**
 
@@ -43,4 +45,4 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * alle o.g.
 
 **Abwesend**
-
+alle o.g
