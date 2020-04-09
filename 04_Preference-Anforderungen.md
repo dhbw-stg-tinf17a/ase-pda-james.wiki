@@ -33,7 +33,7 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * `lectureCalId`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
 
 **Abwesend**
-* `homeAddr`: Adresse als String lat, lang
+* `homeAddr`: Adresse als String lat, long z.B "48.805960, 9.234850"
 * `lecutureCal`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
 * `secretaryMail`: Mailaddresse vom Sekretariat
 ### Diese Präferenzen müssen im Setup gesetzt werden
