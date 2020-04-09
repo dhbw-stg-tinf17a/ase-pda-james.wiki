@@ -47,4 +47,4 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * alle o.g.
 
 **Abwesend**
-alle o.g
+* alle o.g
