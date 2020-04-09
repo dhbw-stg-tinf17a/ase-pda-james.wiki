@@ -3,7 +3,9 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 ---
 
 ### Diese Präferenzen setzt der Nutzer für den Use Case:
-**To-Do**  
+**Tasks**  
+* `ms_todo_folder_id`: Folder_id in ToDo damit die richtige "ToDo-Liste" benutzt wird
+* `ms_task_id`: Wenn der Nutzer nach seiner Nächsten aufgabe gefragt hat, wird die id gespeichert um nach Erledigung das Todo Element löschen zu können, falls der Nutzer das möchte
 
 **Essen**
 
@@ -20,7 +22,10 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * `lecutureCal`: Vorlesungskalender
 * `secretaryMail`: Addresse vom Sekretariat
 ### Diese Präferenzen werden implizit gesetzt (bspw. für bessere Anwendungsperformance), unter welchen Umständen, und wie
-**To-Do**
+**Tasks**
+* `chat_id_ms_todo`: die telegram chat_id vom user (wird automatisch ohne Nutzereingabe gespeichert)
+* `ms_todo_token`: oauth_token für ToDo
+* `ms_todo_refresh_token`: refresh_token um neue oauth_token zu bekommen wenn der alte abgelaufen ist
 
 **Essen**
 
@@ -37,8 +42,8 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * `lecutureCal`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
 * `secretaryMail`: Mailaddresse vom Sekretariat
 ### Diese Präferenzen müssen im Setup gesetzt werden
-**To-Do**
-
+**Tasks**
+* Keine
 **Essen**
 
 **Lernen**
