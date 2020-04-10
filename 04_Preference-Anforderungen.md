@@ -10,6 +10,8 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 **Essen**
 
 **Lernen**
+* `homeAddr`: Adresse zuhause
+* `lecutureCal`: Vorlesungskalender
 
 **Muss los**  
 * `homeAddr`: Adresse zuhause
@@ -42,12 +44,17 @@ Bitte hier die Präferenzen angeben. Sollten bereits Eure Präferenzen in einem 
 * `lecutureCal`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
 * `secretaryMail`: Mailaddresse vom Sekretariat
 ### Diese Präferenzen müssen im Setup gesetzt werden
+
+* `google_auth_tokens`: für Google oAuth2 (s. rest.js)
+
 **Tasks**
 * Keine
 **Essen**
 
 **Lernen**
-
+* `homeAddr`: Adresse als String lat, long z.B "48.805960, 9.234850"
+* `lecutureCal`: ID des Vorlesungskalenders (über Google Kalender API und Buttons); 
+* `emailAddress`: Email-Adresse des Nutzers
 **Muss los**
 * alle o.g.
 
